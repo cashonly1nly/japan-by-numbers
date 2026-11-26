@@ -1,0 +1,12 @@
+# Japan — economy. Sources: IMF World Economic Outlook (GDP in US dollars, growth, GDP per capita); Cabinet Office national accounts (GDP in yen).
+year,gdp_usd_trillion,gdp_yen_trillion,real_gdp_growth_percent,gdp_per_capita_usd
+2015,4.44,533.6,1.6,34921
+2016,5.00,535.5,0.7,39375
+2017,4.93,547.5,1.7,38911
+2018,5.04,557.3,0.7,39833
+2019,5.12,559.7,-0.4,40548
+2020,5.06,539.1,-4.2,40117
+2021,5.01,550.5,2.7,39862
+2022,4.26,560.9,0.9,34047
+2023,4.21,596.2,1.5,33810
+2024,4.02,609.5,0.1,32443
